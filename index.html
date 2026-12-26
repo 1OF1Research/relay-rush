@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relay Rush — a 75-second booth duel</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <canvas id="game" width="960" height="600" role="img" aria-label="Relay Rush game screen" aria-describedby="rules"></canvas>
+  <p id="rules" class="visually-hidden">Relay Rush is a 75-second game for one or two players on five lanes, drawn on a canvas. Sparks score 10, symbols 15 plus 25 when the symbol matches the one you hold within six seconds, gold 50, and glitches cost 15, end your streak and drop your held symbol. Every fifth catch since your last glitch pays 20; misses do not break it, and scores never go below zero. Sharing a lane, whoever got there first takes the token; arrival order counts even inside one frame, and only a tie with no move order to separate it goes to player 1. Player 1 moves with A and D or the touch buttons, and with the arrow keys too when playing the bot; in two players the arrows move player 2. P pauses, and Space starts the next match.</p>
+  <div id="bar">
+    <button id="solo">1 player vs bot</button>
+    <button id="versus">2 players</button>
+    <button id="pause">Pause</button>
+    <button id="sound" aria-pressed="false">Sound: off</button>
+    <span id="hint">Solo: A / D or ← / → &nbsp;·&nbsp; 2 players: A / D + ← / → &nbsp;·&nbsp; Space: next match</span>
+  </div>
+  <div id="touch"><button id="left" aria-label="Move player 1 left">◀</button><button id="right" aria-label="Move player 1 right">▶</button></div>
+</main>
+<script type="module" src="src/main.mjs"></script>
+</body>
+</html>
